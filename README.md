@@ -5,7 +5,7 @@ Biomedical Engineering Student at Johannes Kepler University Linz (Austria) 🇦
 I am passionate about combining Biomedical Engineering, Embedded Systems, Artificial Intelligence, and Software Engineering to develop innovative medical technologies that improve healthcare.
 
 ![Biomedical Engineering](https://img.shields.io/badge/Biomedical%20Engineering-Student-blue?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-Expert-yellow?style=for-the-badge&logo=python)
+![Python](https://img.shields.io/badge/Python-Developer-yellow?style=for-the-badge&logo=python)
 ![C++](https://img.shields.io/badge/C++-Programming-blue?style=for-the-badge&logo=cplusplus)
 ![Arduino](https://img.shields.io/badge/Arduino-Embedded-00979D?style=for-the-badge&logo=arduino)
 ![AI](https://img.shields.io/badge/Artificial%20Intelligence-Learning-red?style=for-the-badge)
