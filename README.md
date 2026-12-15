@@ -1,104 +1,25 @@
-# Hi, I'm Mokhtar Falih 👋
+# Hi, I'm Mokhtar Falih
 
-Biomedical Engineering Student at Johannes Kepler University Linz (Austria) 🇦🇹
+I'm a Medical Engineering student at Johannes Kepler University Linz (JKU). I use this profile to document my university and personal projects in electronics, embedded systems and programming.
 
-I am passionate about combining Biomedical Engineering, Embedded Systems, Artificial Intelligence, and Software Engineering to develop innovative medical technologies that improve healthcare.
+## Projects
 
-![Biomedical Engineering](https://img.shields.io/badge/Biomedical%20Engineering-Student-blue?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-Developer-yellow?style=for-the-badge&logo=python)
-![C++](https://img.shields.io/badge/C++-Programming-blue?style=for-the-badge&logo=cplusplus)
-![Arduino](https://img.shields.io/badge/Arduino-Embedded-00979D?style=for-the-badge&logo=arduino)
-![AI](https://img.shields.io/badge/Artificial%20Intelligence-Learning-red?style=for-the-badge)
----
+| Project | Description |
+| --- | --- |
+| [Optical Density Measurement](https://github.com/falihmokhtar-a11y/Arduino-Optical-Density-Measurement) | Arduino-based optical measurement prototype with sensor readings, reference calibration, an OLED display and CAD enclosure files. |
+| [Arduino & Python Projects](https://github.com/falihmokhtar-a11y/arduino-python-projects) | Small projects on voltage measurement, light sensing and Morse-code communication. |
+| [Code128 Encoder](https://github.com/falihmokhtar-a11y/code128-encoder-cpp) | C++ barcode encoder (Code 128 subset B) with input validation, checksum calculation and unit test cases. |
 
-# 🎓 Education
+## Tools and technologies
 
-**B.Sc. Biomedical Engineering**
+- Programming: Python, C++, MATLAB
+- Electronics: Arduino, sensors, circuit design, KiCad
+- CAD: Fusion 360, 3D modelling
+- Development: Git, GitHub, testing and debugging
 
-Johannes Kepler University Linz (JKU), Austria
+## Education and experience
 
----
+- BSc Medical Engineering — JKU Linz (2025–present)
+- Software & Electronics internship — KEBA AG (2025)
 
-# 💻 Technical Skills
-
-## Programming Languages
-- Python
-- C++
-- MATLAB
-- Arduino
-
-## Electronics & Embedded Systems
-- Embedded Systems
-- Electronic Circuit Design
-- Circuit Analysis
-- Schematic Design
-- Sensor Integration
-- Microcontrollers
-- Arduino Programming
-- PCB Basics
-
-## Biomedical Engineering
-- Medical Devices
-- Biomedical Instrumentation
-- Sensor Systems
-- Medical Technology
-
-## Mechanical Design
-- CAD Design
-- 3D Modeling
-- Mechanical Design
-- Fusion 360
-
-## Engineering Software
-- Arduino IDE
-- KiCad
-- Git
-- GitHub
-
----
-
-# 🚀 Featured Projects
-
-### Arduino Optical Density Measurement System
-An Arduino-based optical density measurement device featuring a custom electronic circuit, embedded software, and a 3D-designed enclosure.
-
-### Embedded Systems Projects
-Arduino-based embedded applications including sensors, communication, and automation.
-
-### Python Engineering Projects
-Python applications developed for engineering, automation, and data processing.
-
-### Medical Engineering Projects
-University projects related to Biomedical Engineering and Medical Technology.
-
-More projects are continuously being added.
-
----
-
-# 🌱 Currently Learning
-
-- Artificial Intelligence
-- Machine Learning
-- Computer Vision
-- Medical Image Processing
-- Software Engineering
-- Medical Device Development
-- Data Analysis
-- Advanced Embedded Systems
-
----
-
-# 🎯 Career Goal
-
-My goal is to become a Biomedical Engineer developing intelligent medical devices, embedded systems, and AI-powered healthcare technologies that improve patient care worldwide.
-
----
-
-# 📫 Connect with Me
-
-GitHub:
-https://github.com/falihmokhtar-a11y
-
----
-
-> *"Continuous learning and building real engineering projects every day."*
+I'm continuing to learn through practical projects and coursework.
